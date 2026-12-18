@@ -22,7 +22,7 @@ workflows:
     - bundle::setup: { }
     - bundle::setup-go: { }
     - script:
-        title: Install golangci-lint v2.16.0
+        title: Install golangci-lint
         inputs:
         - content: |
             #!/usr/bin/env bash
