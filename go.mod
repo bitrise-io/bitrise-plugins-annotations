@@ -1,6 +1,6 @@
 module github.com/bitrise-io/bitrise-plugins-annotations
 
-go 1.27.5
+go 1.26.12
 
 require github.com/spf13/cobra v1.10.2
 
