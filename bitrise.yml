@@ -22,12 +22,12 @@ workflows:
     - bundle::setup: { }
     - bundle::setup-go: { }
     - script:
-        title: Install golangci-lint v2.6.1
+        title: Install golangci-lint v2.16.0
         inputs:
         - content: |
             #!/usr/bin/env bash
             set -ex
-            curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b ./bin v2.6.1
+            curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b ./bin v2.16.0
     - script:
         title: Run golangci-lint
         inputs:
